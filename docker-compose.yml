@@ -1,0 +1,17 @@
+
+services:
+  client:
+    container_name: client
+    build:
+      context: ../fe-v3-x-blog
+      dockerfile: Dockerfile
+
+    ports:
+      - "3000:3000"
+
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOSTNAME: "0.0.0.0"
+
+    restart: unless-stopped
