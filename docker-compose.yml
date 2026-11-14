@@ -27,8 +27,10 @@ services:
       context: ../be-v3x-blog
       dockerfile: Dockerfile
       target: runner
-    ports:
-      - "${NESTJS_PORT}:4000"
+    # ports:
+    #   - "${NESTJS_PORT}:4000"
+    expose: 
+      - "4000"
     environment:
       NODE_ENV: production
       PORT: 4000
