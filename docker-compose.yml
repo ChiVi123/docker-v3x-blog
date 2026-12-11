@@ -8,7 +8,7 @@ services:
       dockerfile: Dockerfile
       target: runner
       args:
-        NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL}
+        API_URL: ${API_INTERNAL_URL:-http://server:4000}
     ports:
       - "${NEXTJS_PORT}:3000"
     environment:
